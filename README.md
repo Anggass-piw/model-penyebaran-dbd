@@ -1,6 +1,12 @@
 # model-penyebaran-dbd
 
+![Language](https://img.shields.io/badge/Language-Python-3776AB?style=flat-square)
+![Category](https://img.shields.io/badge/Domain-Kesehatan-10B981?style=flat-square)
+![Portfolio](https://img.shields.io/badge/Portfolio-Indonesia%20Applied%20Math-0F172A?style=flat-square)
+
 Model ODE penularan demam berdarah (SEIR manusia + SEI vektor), estimasi R0, kalibrasi parameter terhadap kasus bulanan, dan visualisasi dinamika.
+
+![Preview model-penyebaran-dbd](assets/preview.png)
 
 ## Struktur Proyek
 
@@ -37,3 +43,7 @@ dsb.) dengan skema kolom yang sama.
 ## Lisensi
 
 MIT
+
+---
+
+> Bagian dari portofolio **100 Proyek Matematika Terapan & Pemodelan Data Indonesia** oleh [@Anggass-piw](https://github.com/Anggass-piw).
